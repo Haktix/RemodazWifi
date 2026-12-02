@@ -2,8 +2,7 @@
 
 **Web-based universal IR remote, protocol analyzer & AC control — built with ESP32-C3 SuperMini**
 
-<img width="1983" height="780" alt="13b40e0c-e108-4aec-a61a-226f0b6b80cb" src="https://github.com/user-attachments/assets/afe2f3be-a9e5-4e33-bef9-86643a1c4661" />
-
+<img width="1983" height="780" alt="gitRemodazCover" src="https://github.com/user-attachments/assets/cda2de0c-e226-4053-aa66-e59b7f48c99f" />
 
 
 Version **v0.2.5** | DIY hardware project |
@@ -93,7 +92,7 @@ For untethered, battery-powered operation instead of running off USB-C power dir
 ## Wiring
 
 UI lives entirely in the browser. Everything below wires directly to the ESP32-C3 SuperMini.
-<img width="450" height="270" alt="image" src="https://github.com/user-attachments/assets/88cc65c2-e616-453d-b95d-53048187cabe" />
+<img width="430" height="300" alt="image" src="https://github.com/user-attachments/assets/54566bbe-2a86-4389-837b-6cc50edd795e" />
 
 ### MicroSD Module
 
@@ -137,7 +136,7 @@ UI lives entirely in the browser. Everything below wires directly to the ESP32-C
 │                 │              | IR LED anode ──── R(100Ω) ─── 3V3 or 5V |
 └─────────────────┘              └──────────────────┘
 ```
-<img width="300" height="180" alt="image" src="https://github.com/user-attachments/assets/e8d18b33-fd9d-4aca-8e20-b8bad2cb050e" />
+<img width="300" height="180" alt="image" src="https://github.com/user-attachments/assets/6745e4bf-6e44-487d-ab5e-07236a24b3b3" />
 
 NPN transistor (e.g. S8050) driven through a base resistor **1KΩ**, rather than sourcing the IR LED current directly from the GPIO, **100Ω** or **47Ω** is recommended for better IR range.
 
@@ -154,7 +153,7 @@ NPN transistor (e.g. S8050) driven through a base resistor **1KΩ**, rather than
 └─────────────────┘              └──────────────────┘
 ```
 <div align="center">
-  <img width="400" height="225" alt="WS2812" src="https://github.com/user-attachments/assets/5d279319-76f3-4f4b-850c-059386cba4d7" />
+<img width="400" height="225" alt="WS2812" src="https://github.com/user-attachments/assets/680ffc00-e81f-4e77-a6c2-34a923befb4b" />
 </div>
 
 ---
@@ -170,7 +169,8 @@ NPN transistor (e.g. S8050) driven through a base resistor **1KΩ**, rather than
 
 Charge the Li-Po through the TP4056's USB-C port, feed its output into the boost module, and power the ESP32-C3 from the boost module's regulated output. Skip this section entirely if you're running the board straight off USB-C power.
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/872affba-d735-46c3-b5ce-517b66daeb6e" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/cbbdbf11-ceaa-45e2-aef2-b27e79de58e1" />
+
 
 ---
 
@@ -265,7 +265,8 @@ Flash straight from your browser. Nothing to install.
 | `partition-table.bin` | `0x8000` |
 | `firmware.bin` | `0x10000` |
 
-https://github.com/user-attachments/assets/0aca718a-c751-4157-98b9-6defb4e7faa1
+
+https://github.com/user-attachments/assets/c7661537-bb64-4109-a103-046950138d21
 
 
 ### Troubleshooting
@@ -318,9 +319,7 @@ Ships with zero devices — tap **+ Add device** to create your first one and st
 ---
 ### User Interface
 
-
-https://github.com/user-attachments/assets/bc4d6f73-835c-45f6-af20-8593a4569aa4
-
+https://github.com/user-attachments/assets/2f43212c-588f-48d8-81d2-b2479673746e
 
 ## Project Phase
 
